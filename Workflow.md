@@ -2,7 +2,7 @@
 
 ## Milestones
 Milestones are like mini sprints/goals that we are currently doing.  
-We can you this to set objectives/goals for a period of time.  
+We can use this to set objectives/goals for a period of time.  
 You can check our milestones here https://github.com/suriagadiego/ourshop-prototype/milestones.   
 See closed and opened milestones.
 
